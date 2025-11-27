@@ -1,0 +1,5 @@
+{
+  "name": "Drone Arena Designer 3D",
+  "description": "Visualizador 3D interativo de uma arena de treinamento de drones gerada por IA.",
+  "requestFramePermissions": []
+}
